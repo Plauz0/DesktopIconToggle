@@ -80,4 +80,4 @@ This generates `app.ico` / `app_paused.ico` (via `make_icon.ps1`) if missing and
 ---
 
 ### Author
-**Artyom Kraynov (`Plauz0`)** — [Portfolio](https://plauz0.github.io/bio/) · [GitHub](https://github.com/Plauz0) · [Telegram](https://t.me/stapblu)
+**Artem Kraynov (`Plauz0`)** — [Portfolio](https://plauz0.github.io/bio/) · [GitHub](https://github.com/Plauz0) · [Telegram](https://t.me/stapblu)
