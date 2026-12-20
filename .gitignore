@@ -1,0 +1,11 @@
+# Build output (published via GitHub Releases)
+*.exe
+*.pdb
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+*.user
